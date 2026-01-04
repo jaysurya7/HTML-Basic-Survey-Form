@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Code-Y-Gen Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Code-Y-Gen Survey Form</h1>
+    <p id="description" class="established">Please Enter the Details and Submit the Form</p>
+    <form id="survey-form"'>
+      <fieldset>
+        <label id="name-label">Name<input id="name" type="text" placeholder="Enter your name" required /></label>
+        <label id="email-label">Email<input id="email" type="email" placeholder="Enter your Email" required /></label>
+        <label id="number-label">Age <input id="number" type="number" min="18" max="30" placeholder="Age" /  ></label>
+        <label> Which Component of Web Development would you like to proceed with? 
+          <select id="dropdown">
+            <option value="">Select</option>
+            <option value="1">HTML</option>
+            <option value="2">CSS</option>
+            <option value="3">JavaScript</option>
+            <option value="4">MERN</option>
+            <option value="5">Other</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset>
+        <label>Have you done the Web-Programming subject before?</label>
+          <label><input type="radio" class="inline" name="attribute" value="1" /> Yes</label>
+          <label><input type="radio" class="inline" name="attribute" value="2" /> No</label>
+      </fieldset>
+      <fieldset>
+        <label> What is your speciality?
+          <select id="dropdown2">
+            <option value="">Select an option</option>
+            <option value="1">Challenges</option>
+            <option value="2">Projects</option>
+            <option value="3">Leadership</option>
+            <option value="4">Open Source</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset>
+        <label>What would you like to do for the club?</label>
+        <label><input type="checkbox" class="inline" value="Leadership" />Leadership</label>
+        <label><input type="checkbox" class="inline" value="Volunteering" />Volunteering</label>
+        <label><input type="checkbox" class="inline" value="Event Management" />Event Management</label>
+        <label><input type="checkbox" class="inline" value="Projects" />Projects</label>
+      </fieldset>
+      <fieldset>
+        <label> Give a brief introduction about yourself
+          <textarea rows="5" cols="50" placeholder="Please type here"></textarea>
+        </label>
+      </fieldset>
+      <fieldset>
+        <input type="submit" value="Submit" id="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
